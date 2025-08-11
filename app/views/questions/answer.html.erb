@@ -1,0 +1,10 @@
+<div class="container text-center border border-primary rounded-1 shadow-lg mt-3">
+<h1>Stupid Coaching</h1>
+  <h3>I said : <%= @question %></h3>
+</div>
+<div class="container text-center border mt-3">
+<h3>and the coach said : <%= @answer %></h3>
+<div class='btn btn-dark btn-sm' type='button'>
+<%= link_to "Ask a new question", ask_path %>
+</div>
+</div>
